@@ -1,0 +1,4 @@
+[console_scripts]
+qr_detector = ros2_qr_tracker.qr_detector_node:main
+qr_viewer = ros2_qr_tracker.qr_viewer_node:main
+

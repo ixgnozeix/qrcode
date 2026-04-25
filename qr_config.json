@@ -1,0 +1,74 @@
+{
+  "preset_qrcodes": [
+    {
+      "id": 1,
+      "name": "产品A",
+      "data": "PRODUCT-A-12345",
+      "description": "产品A的追踪码",
+      "created_at": "2026-01-23 19:32:31"
+    },
+    {
+      "id": 2,
+      "name": "产品B",
+      "data": "PRODUCT-B-67890",
+      "description": "产品B的追踪码",
+      "created_at": "2026-01-23 19:32:31"
+    },
+    {
+      "id": 3,
+      "name": "仓库入口",
+      "data": "WAREHOUSE-ENTRANCE",
+      "description": "仓库入口标识",
+      "created_at": "2026-01-23 19:32:31"
+    },
+    {
+      "id": 4,
+      "name": "仓库出口",
+      "data": "WAREHOUSE-EXIT",
+      "description": "仓库出口标识",
+      "created_at": "2026-01-23 19:32:31"
+    },
+    {
+      "id": 5,
+      "name": "工位01",
+      "data": "WORKSTATION-01",
+      "description": "第1号工作站",
+      "created_at": "2026-01-23 19:32:31"
+    },
+    {
+      "id": 6,
+      "name": "工位02",
+      "data": "WORKSTATION-02",
+      "description": "第2号工作站",
+      "created_at": "2026-01-23 19:32:31"
+    },
+    {
+      "id": 7,
+      "name": "设备A",
+      "data": "EQUIPMENT-A-001",
+      "description": "设备A的标识码",
+      "created_at": "2026-01-23 19:32:31"
+    },
+    {
+      "id": 8,
+      "name": "设备B",
+      "data": "EQUIPMENT-B-002",
+      "description": "设备B的标识码",
+      "created_at": "2026-01-23 19:32:31"
+    },
+    {
+      "id": 9,
+      "name": "检验点",
+      "data": "INSPECTION-POINT",
+      "description": "质量检验点",
+      "created_at": "2026-01-23 19:32:31"
+    },
+    {
+      "id": 10,
+      "name": "包装区",
+      "data": "PACKING-AREA",
+      "description": "产品包装区域",
+      "created_at": "2026-01-23 19:32:31"
+    }
+  ]
+}

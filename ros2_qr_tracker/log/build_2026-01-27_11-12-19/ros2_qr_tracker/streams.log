@@ -1,0 +1,38 @@
+[0.413s] Invoking command in '/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker': PYTHONPATH=/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build
+[0.554s] running develop
+[0.658s] Removing /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2-qr-tracker.egg-link (link to .)
+[0.671s] Invoked command in '/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker' returned '0': PYTHONPATH=/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build
+[0.672s] Invoking command in '/home/xzx/QRcode/ros2_qr_tracker': PYTHONPATH=/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/ros2_qr_tracker build --build-base /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build install --record /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/install.log --single-version-externally-managed install_data --force
+[0.803s] running egg_info
+[0.803s] writing build/ros2_qr_tracker/ros2_qr_tracker.egg-info/PKG-INFO
+[0.804s] writing dependency_links to build/ros2_qr_tracker/ros2_qr_tracker.egg-info/dependency_links.txt
+[0.804s] writing entry points to build/ros2_qr_tracker/ros2_qr_tracker.egg-info/entry_points.txt
+[0.804s] writing requirements to build/ros2_qr_tracker/ros2_qr_tracker.egg-info/requires.txt
+[0.804s] writing top-level names to build/ros2_qr_tracker/ros2_qr_tracker.egg-info/top_level.txt
+[0.805s] reading manifest file 'build/ros2_qr_tracker/ros2_qr_tracker.egg-info/SOURCES.txt'
+[0.805s] writing manifest file 'build/ros2_qr_tracker/ros2_qr_tracker.egg-info/SOURCES.txt'
+[0.805s] running build
+[0.805s] running build_py
+[0.805s] creating /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build
+[0.805s] creating /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build/lib
+[0.805s] creating /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build/lib/ros2_qr_tracker
+[0.805s] copying ros2_qr_tracker/__init__.py -> /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build/lib/ros2_qr_tracker
+[0.805s] copying ros2_qr_tracker/qr_detector_node.py -> /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build/lib/ros2_qr_tracker
+[0.805s] running install
+[0.805s] running install_lib
+[0.806s] creating /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2_qr_tracker
+[0.806s] copying /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build/lib/ros2_qr_tracker/__init__.py -> /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2_qr_tracker
+[0.806s] copying /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build/lib/ros2_qr_tracker/qr_detector_node.py -> /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2_qr_tracker
+[0.806s] byte-compiling /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2_qr_tracker/__init__.py to __init__.cpython-310.pyc
+[0.806s] byte-compiling /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2_qr_tracker/qr_detector_node.py to qr_detector_node.cpython-310.pyc
+[0.807s] running install_data
+[0.807s] copying resource/ros2_qr_tracker -> /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ament_index/resource_index/packages
+[0.807s] copying package.xml -> /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ros2_qr_tracker
+[0.807s] copying config/qr_config.json -> /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ros2_qr_tracker/config
+[0.807s] copying launch/qr_detector.launch.py -> /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ros2_qr_tracker/launch
+[0.807s] running install_egg_info
+[0.808s] Copying build/ros2_qr_tracker/ros2_qr_tracker.egg-info to /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2_qr_tracker-0.1.0-py3.10.egg-info
+[0.808s] running install_scripts
+[0.819s] Installing qr_detector script to /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/ros2_qr_tracker
+[0.820s] writing list of installed files to '/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/install.log'
+[0.832s] Invoked command in '/home/xzx/QRcode/ros2_qr_tracker' returned '0': PYTHONPATH=/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/ros2_qr_tracker build --build-base /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build install --record /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/install.log --single-version-externally-managed install_data --force

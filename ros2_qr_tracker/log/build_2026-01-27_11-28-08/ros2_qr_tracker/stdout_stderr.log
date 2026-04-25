@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing ros2_qr_tracker.egg-info/PKG-INFO
+writing dependency_links to ros2_qr_tracker.egg-info/dependency_links.txt
+writing entry points to ros2_qr_tracker.egg-info/entry_points.txt
+writing requirements to ros2_qr_tracker.egg-info/requires.txt
+writing top-level names to ros2_qr_tracker.egg-info/top_level.txt
+reading manifest file 'ros2_qr_tracker.egg-info/SOURCES.txt'
+writing manifest file 'ros2_qr_tracker.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2-qr-tracker.egg-link (link to .)
+Installing qr_detector script to /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/ros2_qr_tracker
+Installing qr_viewer script to /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/ros2_qr_tracker
+
+Installed /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker
+running symlink_data

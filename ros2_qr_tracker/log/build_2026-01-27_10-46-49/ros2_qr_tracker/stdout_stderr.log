@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating ros2_qr_tracker.egg-info
+writing ros2_qr_tracker.egg-info/PKG-INFO
+writing dependency_links to ros2_qr_tracker.egg-info/dependency_links.txt
+writing entry points to ros2_qr_tracker.egg-info/entry_points.txt
+writing requirements to ros2_qr_tracker.egg-info/requires.txt
+writing top-level names to ros2_qr_tracker.egg-info/top_level.txt
+writing manifest file 'ros2_qr_tracker.egg-info/SOURCES.txt'
+reading manifest file 'ros2_qr_tracker.egg-info/SOURCES.txt'
+writing manifest file 'ros2_qr_tracker.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2-qr-tracker.egg-link (link to .)
+Installing qr_detector script to /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/ros2_qr_tracker
+
+Installed /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker
+running symlink_data
+creating /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ament_index
+creating /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ament_index/resource_index
+creating /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ament_index/resource_index/packages
+symbolically linking /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/resource/ros2_qr_tracker -> /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ament_index/resource_index/packages
+symbolically linking /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/package.xml -> /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ros2_qr_tracker
+creating /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ros2_qr_tracker/config
+symbolically linking /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/config/qr_config.json -> /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ros2_qr_tracker/config
+creating /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ros2_qr_tracker/launch
+symbolically linking /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/launch/qr_detector.launch.py -> /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/share/ros2_qr_tracker/launch

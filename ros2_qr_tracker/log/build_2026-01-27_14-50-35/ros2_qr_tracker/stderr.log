@@ -1,0 +1,5 @@
+  File "/home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2_qr_tracker/qr_detector_node.py", line 85
+    self.get_logger().info("Publishing detections on /qr_detections"){image_topic}")
+                                                                                  ^
+SyntaxError: unterminated string literal (detected at line 85)
+

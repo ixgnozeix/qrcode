@@ -1,0 +1,18 @@
+[0.412s] Invoking command in '/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker': PYTHONPATH=/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build --no-deps symlink_data
+[0.557s] running develop
+[0.660s] running egg_info
+[0.660s] writing ros2_qr_tracker.egg-info/PKG-INFO
+[0.660s] writing dependency_links to ros2_qr_tracker.egg-info/dependency_links.txt
+[0.660s] writing entry points to ros2_qr_tracker.egg-info/entry_points.txt
+[0.660s] writing requirements to ros2_qr_tracker.egg-info/requires.txt
+[0.660s] writing top-level names to ros2_qr_tracker.egg-info/top_level.txt
+[0.661s] reading manifest file 'ros2_qr_tracker.egg-info/SOURCES.txt'
+[0.661s] writing manifest file 'ros2_qr_tracker.egg-info/SOURCES.txt'
+[0.683s] running build_ext
+[0.683s] Creating /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages/ros2-qr-tracker.egg-link (link to .)
+[0.684s] Installing qr_detector script to /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/ros2_qr_tracker
+[0.684s] Installing qr_viewer script to /home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/ros2_qr_tracker
+[0.684s] 
+[0.684s] Installed /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker
+[0.684s] running symlink_data
+[0.699s] Invoked command in '/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker' returned '0': PYTHONPATH=/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xzx/QRcode/ros2_qr_tracker/install/ros2_qr_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/build --no-deps symlink_data

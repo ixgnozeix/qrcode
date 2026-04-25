@@ -1,0 +1,1 @@
+/home/xzx/QRcode/ros2_qr_tracker/build/ros2_qr_tracker/launch/qr_detector.launch.py
